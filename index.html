@@ -8,11 +8,11 @@
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Angular Photos — Work">
+  <meta property="og:title" content="Angular Photos — Pictures">
   <meta property="og:description" content="A curated portfolio of documentary and artistic photography.">
   <meta property="og:url" content="https://angularphotos.com/">
 
-  <title>Angular Photos — Work</title>
+  <title>Angular Photos — Pictures</title>
 
   <!-- Preconnect to font origins before the stylesheet request -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -227,7 +227,7 @@
 <body>
 
   <!-- Skip to main content (keyboard / screen-reader users) -->
-  <a class="skip-link" href="#gallery">Skip to gallery</a>
+  <a class="skip-link" href="#gallery">Skip to pictures</a>
 
   <!-- HEADER -->
   <header class="header" role="banner">
@@ -244,7 +244,7 @@
     </button>
 
     <nav id="main-nav" class="nav" aria-label="Main navigation">
-      <a href="index.html" aria-current="page">WORK</a>
+      <a href="index.html" aria-current="page">PICTURES</a>
       <a href="videos.html">VIDEOS</a>
       <a href="about.html">ABOUT</a>
       <a href="contact.html">CONTACT</a>
@@ -377,8 +377,10 @@
 
     function getColumns() {
       const w = gallery.offsetWidth;
-      if (w >= 900) return 3;
-      if (w >= 480) return 2;
+      if (w >= 1200) return 5;
+      if (w >= 900) return 4;
+      if (w >= 640) return 3;
+      if (w >= 360) return 2;
       return 1;
     }
 
