@@ -452,32 +452,15 @@
       gallery.classList.remove('gallery--loading');
 
       items.forEach(item => {
-        const img = item.querySelector('img');
-        const span = cols > 1 && img.naturalWidth / img.naturalHeight >= 1.3
-          ? 2
-          : 1;
-        let col = 0;
-        let top = Infinity;
-
-        for (let start = 0; start <= cols - span; start++) {
-          const candidateTop = Math.max(...tops.slice(start, start + span));
-          if (candidateTop < top) {
-            col = start;
-            top = candidateTop;
-          }
-        }
-
+        const col = tops.indexOf(Math.min(...tops));
+        const top = tops[col];
         const left = pad + col * (colW + gap);
-        const width = colW * span + gap * (span - 1);
 
-        item.style.width  = width + 'px';
+        item.style.width  = colW + 'px';
         item.style.left   = left + 'px';
         item.style.top    = top  + 'px';
 
-        const bottom = top + item.offsetHeight + gap;
-        for (let occupiedCol = col; occupiedCol < col + span; occupiedCol++) {
-          tops[occupiedCol] = bottom;
-        }
+        tops[col] = top + item.offsetHeight + gap;
       });
 
       gallery.style.height = Math.max(...tops) + pad + 'px';
