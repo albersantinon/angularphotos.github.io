@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Angular Photos — A curated portfolio of documentary and artistic photography.">
-  <meta name="theme-color" content="#0d0d0d">
+  <meta name="theme-color" content="#ffffff">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -17,25 +17,27 @@
   <!-- Preconnect to font origins before the stylesheet request -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=5">
 
   <style>
     /* ── Reset & base ───────────────────────────────────── */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
-      --color-bg:      #0d0d0d;
-      --color-surface: #1a1a1a;
-      --color-text:    #e8e6e1;
-      --color-muted:   #888;
-      --color-accent:  #e8e6e1;
-      --color-border:  #222;
+      --color-bg:      #fff;
+      --color-surface: #f2f2ef;
+      --color-text:    #1a1a1a;
+      --color-muted:   #6d6d6d;
+      --color-accent:  #43877e;
+      --color-border:  #e5e5e5;
+      --color-logo:    #4d9b8e;
       --font-main:     'Inter', sans-serif;
+      --font-display:  'Anton', sans-serif;
       --header-h:      56px;
-      --gap:           clamp(8px, 1.5vw, 16px);
-      --radius:        4px;
+      --gap:           clamp(2px, .35vw, 6px);
+      --radius:        0;
     }
 
     html { scroll-behavior: smooth; }
@@ -87,10 +89,12 @@
     }
 
     .logo {
-      font-size: clamp(.75rem, 2vw, .875rem);
-      font-weight: 700;
-      letter-spacing: .12em;
-      color: var(--color-text);
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+      font-weight: 400;
+      letter-spacing: .025em;
+      line-height: 1;
+      color: var(--color-logo);
       text-decoration: none;
       flex-shrink: 0;
     }
@@ -264,126 +268,104 @@
         Every img needs a descriptive alt — update each one with a real
         description so screen-reader users understand what's shown.
       -->
-      <a href="images/sherwood.jpg" class="gallery-item">
-        <img src="images/sherwood.jpg"
+      <a href="images/brogo.jpg" class="gallery-item">
+        <img src="images/brogo.jpg"
              fetchpriority="high"
-             alt="Sherwood Festival in Padua">
-      </a>
-      <a href="images/cheuk.jpg" class="gallery-item">
-        <img src="images/cheuk.jpg" alt="Portrait of Cheuk">
-      </a>
-      <a href="images/pontile.jpg" class="gallery-item">
-        <img src="images/pontile.jpg" alt="Pier extending over calm water">
-      </a>
-      <a href="images/elastic.jpg" class="gallery-item">
-        <img src="images/elastic.jpg" alt="Elastic band stretched in motion">
-      </a>
-      <a href="images/bosco.jpg" class="gallery-item">
-        <img src="images/bosco.jpg" alt="Hazy woodland scene with soft light">
-      </a>
-      <a href="images/kid.jpg" class="gallery-item">
-        <img src="images/kid.jpg" alt="Child on top of his mum's shoulders at a concert">
-      </a>
-      <a href="images/church.jpg" class="gallery-item">
-        <img src="images/church.jpg" alt="Church exterior with moody lighting">
-      </a>
-      <a href="images/cat.jpg" class="gallery-item">
-        <img src="images/cat.jpg" alt="Silhouette of a person standing by a fence at sunset">
-      </a>
-      <a href="images/tre.jpeg" class="gallery-item">
-        <img src="images/tre.jpeg" alt="wax head promo shot">
-      </a>
-      <a href="images/birds.jpg" class="gallery-item">
-        <img src="images/birds.jpg" alt="Small bird perched on a branch">
-      </a>
-      <a href="images/slap.jpg" class="gallery-item">
-        <img src="images/slap.jpg" alt="Two people photographed together in cyan light">
-      </a>
-      <a href="images/whalleys2.jpg" class="gallery-item">
-        <img src="images/whalleys2.jpg" alt="Band posing together beside a brick building in black and white">
-      </a>
-      <a href="images/burger.jpg" class="gallery-item">
-        <img src="images/burger.jpg" alt="Burger being prepared in a kitchen">
-      </a>
-      <a href="images/bartenders.jpg" class="gallery-item">
-        <img src="images/bartenders.jpg" alt="People gathered at a bar under red light">
-      </a>
-      <a href="images/waxx.jpeg" class="gallery-item">
-        <img src="images/waxx.jpeg" alt="Wax Head promo shot in Manchester">
-      </a>
-      <a href="images/granny.jpg" class="gallery-item">
-        <img src="images/granny.jpg" alt="Elderly woman walking in Venice">
-      </a>
-      <a href="images/tagada.jpg" class="gallery-item">
-        <img src="images/tagada.jpg" alt="Green-lit fairground ride at night">
-      </a>
-      <a href="images/jake.jpg" class="gallery-item">
-        <img src="images/jake.jpg" alt="Portrait of Jake">
-      </a>
-      <a href="images/pinkroom.jpg" class="gallery-item">
-        <img src="images/pinkroom.jpg" alt="Bubbletea and cigarettes playing pink room in Manchester">
-      </a>
-      <a href="images/goat4.jpg" class="gallery-item">
-        <img src="images/goat4.jpg" alt="Guitarist performing in black and white on stage">
-      </a>
-      <a href="images/club27.jpg" class="gallery-item">
-        <img src="images/club27.jpg" alt="Club 27 scene">
-      </a>
-      <a href="images/junction.jpg" class="gallery-item">
-        <img src="images/junction.jpg" alt="Guitarist performing beneath blue stage lights">
-      </a>
-      <a href="images/club.jpg" class="gallery-item">
-        <img src="images/club.jpg" alt="A figure in a green-lit club">
-      </a>
-      <a href="images/levitation.jpg" class="gallery-item">
-        <img src="images/levitation.jpg" alt="Singer and guitarist captured in motion on stage">
-      </a>
-      <a href="images/whalleys.jpg" class="gallery-item">
-        <img src="images/whalleys.jpg" alt="Band posing together on a city street in black and white">
-      </a>
-      <a href="images/capovilla.jpg" class="gallery-item">
-        <img src="images/capovilla.jpg" alt="Singer performing into a microphone on stage">
-      </a>
-      <a href="images/homee.jpg" class="gallery-item">
-        <img src="images/homee.jpg" alt="Home Club">
-      </a>
-      <a href="images/whitehotel.jpg" class="gallery-item">
-        <img src="images/whitehotel.jpg" alt="Slap Rash playing at the White Hotel in Manchester">
-      </a>
-      <a href="images/ieia.jpg" class="gallery-item">
-        <img src="images/ieia.jpg" alt="Ieia at Club27">
-      </a>
-      <a href="images/drummer.jpg" class="gallery-item">
-        <img src="images/drummer.jpg" alt="Drummer mid-performance on stage">
-      </a>
-      <a href="images/phantoms.jpg" class="gallery-item">
-        <img src="images/phantoms.jpg" alt="Ghostly figures in low light">
-      </a>
-      <a href="images/simo.jpg" class="gallery-item">
-        <img src="images/simo.jpg" alt="Close portrait of a drummer wearing a cap">
-      </a>
-      <a href="images/feet.jpg" class="gallery-item">
-        <img src="images/feet.jpg" alt="Shoes and cables on a concert stage">
-      </a>
-      <a href="images/queer.jpeg" class="gallery-item">
-        <img src="images/queer.jpeg" alt="Queer night CSO Django">
-      </a>
-      <a href="images/stage.jpg" class="gallery-item">
-        <img src="images/stage.jpg" alt="Musician seen from behind beneath a spotlight">
-      </a>
-      <a href="images/anezina.jpg" class="gallery-item">
-        <img src="images/anezina.jpg" alt="Anezina portrait">
-      </a>
-      <a href="images/blowout.jpg" class="gallery-item">
-        <img src="images/blowout.jpg" alt="Two people photographed at night in black and white">
+             alt="Crowdsurfing">
       </a>
       <a href="images/rares.jpg" class="gallery-item">
         <img src="images/rares.jpg" alt="Musician performing in a narrow beam of stage light">
       </a>
-      <a href="images/brogo.jpg" class="gallery-item">
-        <img src="images/brogo.jpg" alt="Crowdsurfing">
+      <a href="images/blowout.jpg" class="gallery-item">
+        <img src="images/blowout.jpg" alt="Two people photographed at night in black and white">
       </a>
-
+      <a href="images/anezina.jpg" class="gallery-item">
+        <img src="images/anezina.jpg" alt="Anezina portrait">
+      </a>
+      <a href="images/stage.jpg" class="gallery-item">
+        <img src="images/stage.jpg" alt="Musician seen from behind beneath a spotlight">
+      </a>
+      <a href="images/queer.jpeg" class="gallery-item">
+        <img src="images/queer.jpeg" alt="Queer night CSO Django">
+      </a>
+      <a href="images/simo.jpg" class="gallery-item">
+        <img src="images/simo.jpg" alt="Close portrait of a drummer wearing a cap">
+      </a>
+      <a href="images/phantoms.jpg" class="gallery-item">
+        <img src="images/phantoms.jpg" alt="Ghostly figures in low light">
+      </a>
+      <a href="images/drummer.jpg" class="gallery-item">
+        <img src="images/drummer.jpg" alt="Drummer mid-performance on stage">
+      </a>
+      <a href="images/ieia.jpg" class="gallery-item">
+        <img src="images/ieia.jpg" alt="Ieia at Club27">
+      </a>
+      <a href="images/homee.jpg" class="gallery-item">
+        <img src="images/homee.jpg" alt="Home Club">
+      </a>
+      <a href="images/capovilla.jpg" class="gallery-item">
+        <img src="images/capovilla.jpg" alt="Singer performing into a microphone on stage">
+      </a>
+      <a href="images/whalleys.jpg" class="gallery-item">
+        <img src="images/whalleys.jpg" alt="Band posing together on a city street in black and white">
+      </a>
+      <a href="images/levitation.jpg" class="gallery-item">
+        <img src="images/levitation.jpg" alt="Singer and guitarist captured in motion on stage">
+      </a>
+      <a href="images/club.jpg" class="gallery-item">
+        <img src="images/club.jpg" alt="A figure in a green-lit club">
+      </a>
+      <a href="images/junction.jpg" class="gallery-item">
+        <img src="images/junction.jpg" alt="Guitarist performing beneath blue stage lights">
+      </a>
+      <a href="images/club27.jpg" class="gallery-item">
+        <img src="images/club27.jpg" alt="Club 27 scene">
+      </a>
+      <a href="images/goat4.jpg" class="gallery-item">
+        <img src="images/goat4.jpg" alt="Guitarist performing in black and white on stage">
+      </a>
+      <a href="images/pinkroom.jpg" class="gallery-item">
+        <img src="images/pinkroom.jpg" alt="Bubbletea and cigarettes playing pink room in Manchester">
+      </a>
+      <a href="images/jake.jpg" class="gallery-item">
+        <img src="images/jake.jpg" alt="Portrait of Jake">
+      </a>
+      <a href="images/tagada.jpg" class="gallery-item">
+        <img src="images/tagada.jpg" alt="Green-lit fairground ride at night">
+      </a>
+      <a href="images/granny.jpg" class="gallery-item">
+        <img src="images/granny.jpg" alt="Elderly woman walking in Venice">
+      </a>
+      <a href="images/waxx.jpeg" class="gallery-item">
+        <img src="images/waxx.jpeg" alt="Wax Head promo shot in Manchester">
+      </a>
+      <a href="images/bartenders.jpg" class="gallery-item">
+        <img src="images/bartenders.jpg" alt="People gathered at a bar under red light">
+      </a>
+      <a href="images/burger.jpg" class="gallery-item">
+        <img src="images/burger.jpg" alt="Burger being prepared in a kitchen">
+      </a>
+      <a href="images/whalleys2.jpg" class="gallery-item">
+        <img src="images/whalleys2.jpg" alt="Band posing together beside a brick building in black and white">
+      </a>
+      <a href="images/slap.jpg" class="gallery-item">
+        <img src="images/slap.jpg" alt="Two people photographed together in cyan light">
+      </a>
+      <a href="images/birds.jpg" class="gallery-item">
+        <img src="images/birds.jpg" alt="Small bird perched on a branch">
+      </a>
+      <a href="images/tre.jpeg" class="gallery-item">
+        <img src="images/tre.jpeg" alt="wax head promo shot">
+      </a>
+      <a href="images/cat.jpg" class="gallery-item">
+        <img src="images/cat.jpg" alt="Silhouette of a person standing by a fence at sunset">
+      </a>
+      <a href="images/church.jpg" class="gallery-item">
+        <img src="images/church.jpg" alt="Church exterior with moody lighting">
+      </a>
+      <a href="images/elastic.jpg" class="gallery-item">
+        <img src="images/elastic.jpg" alt="Elastic band stretched in motion">
+      </a>
     </section>
   </main>
 
@@ -429,8 +411,6 @@
 
     function getColumns() {
       const w = gallery.offsetWidth;
-      if (w >= 1200) return 5;
-      if (w >= 900) return 4;
       if (w >= 640) return 3;
       if (w >= 360) return 2;
       return 1;
@@ -448,22 +428,126 @@
       const total  = gallery.offsetWidth - pad * 2;
       const colW   = (total - gap * (cols - 1)) / cols;
       const tops   = new Array(cols).fill(0);
+      const lastItemInColumn = new Array(cols).fill(null);
 
       gallery.classList.remove('gallery--loading');
 
       items.forEach(item => {
-        const col = tops.indexOf(Math.min(...tops));
-        const top = tops[col];
-        const left = pad + col * (colW + gap);
+        item.style.height = '';
+        const img = item.querySelector('img');
+        img.style.height = '';
+        img.style.objectFit = '';
+      });
 
-        item.style.width  = colW + 'px';
+      // Balance the trailing tiles so the gallery ends flush across every column.
+      const balanceCount = Math.min(items.length, cols === 3 ? 15 : cols === 2 ? 19 : 0);
+      const balanceStart = items.length - balanceCount;
+
+      items.slice(0, balanceStart).forEach(item => {
+        const img = item.querySelector('img');
+        const isLandscape = img.naturalWidth / img.naturalHeight >= 1.3;
+        let span = 1;
+
+        if (cols > 2 && isLandscape) {
+          let bestSpanTop = Infinity;
+          let bestSpanSpread = Infinity;
+
+          for (let start = 0; start <= cols - 2; start++) {
+            const pairTops = tops.slice(start, start + 2);
+            const candidateTop = Math.max(...pairTops);
+            const spread = candidateTop - Math.min(...pairTops);
+
+            if (candidateTop < bestSpanTop ||
+                (candidateTop === bestSpanTop && spread < bestSpanSpread)) {
+              bestSpanTop = candidateTop;
+              bestSpanSpread = spread;
+            }
+          }
+
+          if (bestSpanSpread <= gap * 2) span = 2;
+        }
+
+        let col = 0;
+        let top = Infinity;
+
+        for (let start = 0; start <= cols - span; start++) {
+          const candidateTop = Math.max(...tops.slice(start, start + span));
+          if (candidateTop < top) {
+            col = start;
+            top = candidateTop;
+          }
+        }
+
+        const left = pad + col * (colW + gap);
+        const width = colW * span + gap * (span - 1);
+
+        item.style.width  = width + 'px';
         item.style.left   = left + 'px';
         item.style.top    = top  + 'px';
 
-        tops[col] = top + item.offsetHeight + gap;
+        const bottom = top + item.offsetHeight + gap;
+        for (let occupiedCol = col; occupiedCol < col + span; occupiedCol++) {
+          tops[occupiedCol] = bottom;
+          lastItemInColumn[occupiedCol] = item;
+        }
       });
 
-      gallery.style.height = Math.max(...tops) + pad + 'px';
+      const balancedItems = items.slice(balanceStart);
+      balancedItems.forEach(item => {
+        item.style.width = colW + 'px';
+      });
+
+      const heights = balancedItems.map(item => item.offsetHeight + gap);
+      const balancedTops = tops.slice();
+      const assignment = new Array(balancedItems.length);
+      let bestSpread = Infinity;
+      let bestAssignment = assignment.slice();
+
+      function findBestColumnAssignment(index) {
+        if (index === balancedItems.length) {
+          const spread = Math.max(...balancedTops) - Math.min(...balancedTops);
+          if (spread < bestSpread) {
+            bestSpread = spread;
+            bestAssignment = assignment.slice();
+          }
+          return;
+        }
+
+        for (let col = 0; col < cols; col++) {
+          assignment[index] = col;
+          balancedTops[col] += heights[index];
+          findBestColumnAssignment(index + 1);
+          balancedTops[col] -= heights[index];
+        }
+      }
+
+      findBestColumnAssignment(0);
+
+      balancedItems.forEach((item, index) => {
+        const col = bestAssignment[index];
+        const top = tops[col];
+
+        item.style.width = colW + 'px';
+        item.style.left = pad + col * (colW + gap) + 'px';
+        item.style.top = top + 'px';
+
+        tops[col] = top + item.offsetHeight + gap;
+        lastItemInColumn[col] = item;
+      });
+
+      const contentBottom = Math.max(...tops) - gap;
+      lastItemInColumn.forEach((item, col) => {
+        const columnBottom = tops[col] - gap;
+        const extraHeight = contentBottom - columnBottom;
+        if (!item || extraHeight <= 1) return;
+
+        item.style.height = item.offsetHeight + extraHeight + 'px';
+        const img = item.querySelector('img');
+        img.style.height = '100%';
+        img.style.objectFit = 'cover';
+      });
+
+      gallery.style.height = contentBottom + pad + 'px';
     }
 
     // Add loading class before images arrive so items stack naturally

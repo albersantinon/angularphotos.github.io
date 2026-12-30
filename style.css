@@ -6,15 +6,17 @@
 /* ── Design tokens ───────────────────────────────────────── */
 :root {
   /* Colours */
-  --color-bg:       #0d0d0d;
-  --color-surface:  #1a1a1a;
-  --color-text:     #e8e6e1;
-  --color-muted:    #888;
-  --color-border:   #222;
-  --color-accent:   #e8e6e1;
+  --color-bg:       #fff;
+  --color-surface:  #f2f2ef;
+  --color-text:     #1a1a1a;
+  --color-muted:    #6d6d6d;
+  --color-border:   #e5e5e5;
+  --color-accent:   #43877e;
+  --color-logo:     #4d9b8e;
 
   /* Typography */
   --font-main: 'Inter', sans-serif;
+  --font-display: 'Anton', sans-serif;
   --text-xs:   .75rem;
   --text-sm:   .875rem;
   --text-base: 1rem;
@@ -32,7 +34,7 @@
 
   /* Layout */
   --header-h:        56px;
-  --gallery-gap:     clamp(6px, 1.2vw, 14px);
+  --gallery-gap:     clamp(2px, .35vw, 6px);
   --gallery-min-col: min(260px, 100%);
   --content-max:     700px;
   --text-max:        55ch;   /* comfortable line length */
@@ -43,7 +45,7 @@
   --ease-out:      cubic-bezier(.25, .46, .45, .94);
 
   /* Misc */
-  --radius: 4px;
+  --radius: 0;
 }
 
 /* ── Reset ───────────────────────────────────────────────── */
@@ -120,9 +122,12 @@ a {
 
 /* Logo — always first in flex order, above mobile nav overlay */
 .logo {
-  font-size:      var(--text-xs);
-  font-weight:    700;
-  letter-spacing: .12em;
+  color:          var(--color-logo);
+  font-family:    var(--font-display);
+  font-size:      clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight:    400;
+  letter-spacing: .025em;
+  line-height:    1;
   white-space:    nowrap;
   flex-shrink:    0;
   order:          0;
@@ -188,30 +193,31 @@ main { flex: 1; }
 }
 
 .about h1 {
-  font-size:     var(--text-2xl);
+  color:          var(--color-logo);
+  font-size:     clamp(2rem, 4vw, 2.5rem);
   font-weight:   700;
   letter-spacing: .04em;
-  line-height:   1.15;
+  line-height:   1.1;
   margin-bottom: var(--space-sm);
 }
 
 .about-sub {
-  font-size:     var(--text-lg);
+  font-size:     1.0625rem;
   font-weight:   500;
   color:         var(--color-muted);
-  margin-bottom: var(--space-lg);
+  margin-bottom: 2rem;
   line-height:   1.5;
   max-width:     var(--text-max);
 }
 
 .about-text {
-  font-size:   var(--text-base);
-  line-height: 1.75;
+  font-size:   .9375rem;
+  line-height: 1.7;
   color:       var(--color-text);
   max-width:   var(--text-max);
 }
 .about-text + .about-text {
-  margin-top: 1.25rem;
+  margin-top: 1.125rem;
 }
 
 /* ── Contact page ────────────────────────────────────────── */
@@ -262,12 +268,14 @@ main { flex: 1; }
 }
 
 .video-heading h1 {
+  color: var(--color-logo);
   font-size: var(--text-2xl);
   line-height: 1;
   letter-spacing: .08em;
 }
 
 .video-heading h2 {
+  color: var(--color-logo);
   font-size: var(--text-xl);
   line-height: 1;
   letter-spacing: .08em;
